@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papelería El Artista</title>
+    <style>
+       
+        body {
+            font-family: Bradley Hand ITC;
+            margin: 0;
+            padding: 0;
+          background: radial-gradient(circle, #00c6ff, #0072ff);
+        }
+        header {
+            background-color: #836add; 
+            color: white;
+            padding: 1em 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav {
+            background-color: #4e9ceb; 
+            color: white;
+            padding: 0.5em;
+            text-align: center;
+        }
+        nav a {
+            color: rgb(72, 55, 224);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: #26befa; 
+        }
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            overflow: hidden;
+            background-color: rgb(8, 45, 209);
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        h2 {
+            color: mediumspringgreen;
+            border-bottom: 2px solid lightblue;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+        .product-category {
+            margin-bottom: 30px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .product-category h3 {
+            color: #70a3d6;
+            margin-top: 0;
+        }
+        .product-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Diseño de rejilla adaptable */
+            gap: 15px;
+        }
+        .product-item {
+            border: 1px solid #eee;
+            padding: 10px;
+            text-align: center;
+            border-radius: 4px;
+            background-color: #f9f9f9;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .product-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .product-item img {
+            max-width: 100%;
+            height: 150px; /* Altura fija para las imágenes */
+            object-fit: cover; /* Para que las imágenes se ajusten bien */
+            margin-bottom: 10px;
+            border-radius: 3px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            background-color: #34495e;
+            color: white;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Papelería "El Artista"</h1>
+        <p>Tu fuente de inspiración y creatividad</p>
+    </header>
+
+    <nav>
+        <a href="#material-escribir">Material de Escritura</a>
+        <a href="#dibujo-pintura">Dibujo y Pintura</a>
+      
+    </nav>
+
+    <div class="container">
+        <section id="bienvenida">
+            <h2>¡Bienvenido a El Artista!</h2>
+            <p>Descubre un mundo de colores, texturas y herramientas para dar vida a tus ideas. En Papelería El Artista, seleccionamos cuidadosamente cada producto para que tengas la mejor experiencia creativa.</p>
+        </section>
+
+        <section id="material-escribir" class="product-category">
+            <h3>Material de Escritura</h3>
+            <div class="product-list">
+                <div class="product-item">
+                   <a href="boligrafos.html"><img src="c46ed63165b1f13b02eef1e7568e5c52.jpg" alt="Bolígrafo de Gel"></a>
+                    <h4>Bolígrafo de Gel</h4>
+                    <p>Colores vibrantes y escritura suave.</p>
+                    <p><strong>$2.50</strong></p>
+                </div>
+                <div class="product-item">
+                     <a href="lapiceras2.html"><img src="ff138ca620c7accbf1e43d2e0e8fcaa0.jpg" alt="Pluma Fuente"></a>
+                    <h4>Pluma Fuente Premium</h4>
+                    <p>Elegancia y precisión en cada trazo.</p>
+                    <p><strong>$15.00</strong></p>
+                </div>
+                <div class="product-item">
+                    <a href="marcadores.html"><img src="marcador.jpg" alt="Marcador Permanente"></a>
+                    <h4>Marcadores Permanentes (Set x 12)</h4>
+                    <p>Ideales para superficies diversas.</p>
+                    <p><strong>$10.00</strong></p>
+                </div>
+                <div class="product-item">
+                    <a href="lapices.html"><img src="lapizmecanico2.jpg" alt="Lapicero Mecánico"></a>
+                    <h4>Lapicero Mecánico 0.7mm</h4>
+                    <p>Precisión y comodidad para el día a día.</p>
+                    <p><strong>$3.00</strong></p>
+                </div>
+                
+
+                <!-- Puedes añadir más productos aquí -->
+            </div>
+        </section>
+
+        <section id="dibujo-pintura" class="product-category">
+            <h3>Dibujo y Pintura</h3>
+            <div class="product-list">
+                <div class="product-item">
+                    <a href="colores.html"><img src="lapicesdecolores.jpg" alt="Lápices de Colorear"></a>
+                    <h4>Lápices de Colorear (Set x 24)</h4>
+                    <p>Tonos ricos y alta pigmentación.</p>
+                    <p><strong>$8.00</strong></p>
+                </div>
+                <div class="product-item">
+                   <a href="acuarelas.html"><img src="acuarelas.jpg" alt="Acuarelas Profesionales"></a>
+                    <h4>Acuarelas Profesionales (Set x 18)</h4>
+                    <p>Colores intensos y miscibles.</p>
+                    <p><strong>$25.00</strong></p>
+                </div>
+                <div class="product-item">
+                    <a href="pinceles.html"><img src="pinceles.jpg" alt="Pinceles Variados"></a>
+                    <h4>Set de Pinceles (Variados)</h4>
+                    <p>Para diferentes técnicas y acabados.</p>
+                    <p><strong>$12.00</strong></p>
+                </div>
+                <div class="product-item">
+                    <a href="hojas.html"><img src="papel.jpg" alt="Bloque de Papel"></a>
+                    <h4>Bloque Papel Dibujo A4 (50 hojas)</h4>
+                    <p>Gramaje ideal para bocetos y técnicas secas.</p>
+                    <p><strong>$6.00</strong></p>
+                </div>
+                <!-- Puedes añadir más productos aquí -->
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Papelería El Artista. Todos los derechos reservados.</p>
+        <p>Contacto: info@elartista.com | Teléfono: +123 456 7890</p>
+        <p>Instragram:elartista_123 | Facebook: el Artista</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>boligrafos</title>
+  <style>
+    body {
+      font-family: Bradley Hand ITC;
+      margin: 0;
+      padding: 20px;
+      background: radial-gradient(circle, #00c6ff, #0072ff);
+    }
+
+    header {
+      background-color:  #00c6ff;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      border-radius: 2px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    #resumen {
+      margin: 30px auto;
+      max-width: 600px;
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 2px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      font-size: 18px;
+      color: #333;
+    }
+
+    .producto {
+      background-color: #ffffff;
+      border: 1px solid #ddd;
+      border-radius: 2px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 900px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      display: flex;
+      align-items: center;
+      gap: 20px;
+     
+    }
+
+    .producto img {
+      width: 100px;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    .producto-info {
+      flex-grow: 1;
+    }
+
+    .producto h3 {
+      margin: 0;
+      color: #9ae4e4;
+    }
+
+    .producto p {
+      font-size: 16px;
+      color: #0f86e7;
+    }
+
+    .producto button {
+      background-color: #4a90e2;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 2px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .producto button:hover {
+      background-color: #75a9dd;
+    }
+
+    .acciones {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .acciones button {
+      margin: 10px;
+      padding: 12px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background-color: #2e92cc;
+      color: white;
+      transition: background-color 0.3s ease;
+    }
+
+
+    .acciones .regresar {
+      background-color: #e74c3c;
+    }
+
+    .acciones .regresar:hover {
+      background-color: #77dfdf;
+    }
+
+  
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>boligrafos 🖊️</h1>
+  </header>
+
+  <div id="resumen">
+    <strong>Productos comprados:</strong> <span id="contador">0</span><br>
+    <strong>Precio a pagar:</strong> $<span id="precio">0.00</span>
+  </div>
+
+  <div class="producto">
+    <img src="c46ed63165b1f13b02eef1e7568e5c52.jpg" alt="Bolígrafos">
+    <div class="producto-info">
+      <h3>Boligrafos (set x 3) </h3>
+      <p>Precio: $20.00</p>
+      <a href="pagar.html"><button>Comprar</button></a>
+    </div>
+  </div>
+
+  <div class="producto">
+    <img src="boligrafodegel.jpg" alt="Bolígrafos de Gel">
+    <div class="producto-info">
+      <h3>Bolígrafos de Gel</h3>
+      <p>Precio: $7.00</p>
+      <a href="pagar.html"><button>Comprar</button></a>
+    </div>
+  </div>
+
+  <div class="producto">
+    <img src="paquetedeboligrafosjpg.jpg" alt="Bolígrafos de colores">
+    <div class="producto-info">
+      <h3>Bolígrafos de colores(set x 10)</h3>
+      <p>Precio: $15.00</p>
+      <a href="pagar.html"><button>Comprar</button></a>
+    </div>
+  </div>
+
+  <div class="producto">
+    <img src="corrector.jpg" alt="corrector">
+    <div class="producto-info">
+      <h3>corrector</h3>
+      <p>Precio: $10.00</p>
+      <a href="pagar.html"><button>Comprar</button></a>
+    </div>
+  </div>
+
+
+  <div class="acciones">
+    <button class="regresar" onclick="window.location.href='index.html'">Regresar</button>
+  </div>
+
+
+</body>
+</html>

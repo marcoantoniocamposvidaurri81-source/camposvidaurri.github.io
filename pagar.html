@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulario de Pago</title>
+  <style>
+    body {
+      font-family: 'Bradley Hand ITC', cursive;
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle, #00c6ff, #0072ff);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #00c6ff;
+      color: white;
+      padding: 20px;
+      width: 100%;
+      text-align: center;
+    }
+
+    form {
+      background: white;
+      border-radius: 2px;
+      padding: 30px;
+      margin-top: 30px;
+      width: 90%;
+      max-width: 500px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    label {
+      font-size: 1.1em;
+      margin-bottom: 2px;
+    }
+
+    input[type="text"],
+    input[type="text"] {
+      padding: 10px;
+      border: 1px solid #969696;
+      border-radius: 2px;
+      font-size: 1em;
+    }
+
+    .checkbox-group {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .checkbox-group label {
+      font-size: 1em;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px;
+      background-color: #8fd1e4;
+      color: rgb(255, 255, 255);
+      border: none;
+      border-radius: 2px;
+      font-size: 1em;
+      cursor: pointer;
+      text-decoration: none;
+
+    }
+
+    button:hover {
+      background-color: #0072ff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pago 🤑🫰</h1>
+  </header>
+
+  <form>
+    <label for="producto">Nombre del producto</label>
+    <input type="text" id="producto" name="producto" />
+
+    <label for="cantidad">Cantidad a comprar</label>
+    <input type="text" id="cantidad" name="cantidad" />
+
+    <label>Forma de pago</label>
+    <div class="checkbox-group">
+      <label><input type="checkbox" name="pago" value="efectivo" /> Efectivo</label>
+      <label><input type="checkbox" name="pago" value="tarjeta" /> Tarjeta</label>
+    </div>
+
+    <label for="numero">Número de tarjeta (si aplica)</label>
+    <input type="text" id="numero" name="numero" />
+
+    <label for="total">Monto del pago</label>
+    <input type="text" id="total" name="total" />
+
+    <button type="submit"><a href="agradecimiento.html">Enviar</a></button>
+  </form>
+
+  <button onclick="window.location.href='pricipal.html'">Regresar</button>
+</body>
+</html>
